@@ -93,7 +93,7 @@ This will create `go.mod` and `go.sum` files with gitrans as a dependency.
 Create `git_patch.gox` in the `.gitrans` or `.github` directory:
 
 ```go
-// ...
+// TODO
 ```
 
 ### Step 6: Run gitrans
