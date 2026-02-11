@@ -26,6 +26,8 @@ echo doc.**.users@($name == "ken").$age.0
 foo@cond
 ```
 
+It is equivalent to
+
 ```go
 [self for self in foo.XGo_Enum() if func(self NodeT) bool { return cond }(self)]
 ```
