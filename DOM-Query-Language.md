@@ -29,5 +29,8 @@ foo@cond
 It is equivalent to
 
 ```go
+func(yield func(Node) bool) {
+    ...
+}
 [self for self in foo.XGo_Enum() if func(self NodeT) bool { return cond }(self)]
 ```
