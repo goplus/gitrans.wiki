@@ -20,17 +20,18 @@
 echo doc.**.users@($name == "ken").$age.0
 ```
 
-## NodeSelect: @cond
-
-```go
-foo@cond
-```
+## NodeSelect: expr@cond
 
 It is equivalent to
 
 ```go
-func(yield func(Node) bool) {
-    ...
-}
-[self for self in foo.XGo_Enum() if func(self NodeT) bool { return cond }(self)]
+NodeSet_Cast(func(yield func(NodeType) bool) {
+    it := expr.XGo_Enum()
+    it(func(self NodeSet) bool {
+        if cond {
+            yield(self.XGo_Node())
+        }
+    })
+})
 ```
+
