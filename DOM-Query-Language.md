@@ -1,7 +1,7 @@
-## HTML
+## DQL
 
-* Node: https://pkg.go.dev/golang.org/x/net/html#Node
-* NodeSet: `type NodeSet iter.Seq[*Node]`
+* HTML Node: https://pkg.go.dev/golang.org/x/net/html#Node
+* HTML NodeSet: `type NodeSet iter.Seq[*Node]`
 * ChildNodes: `.name as NodeSet`
   * `.ident`
   * `."element-name"`
@@ -20,3 +20,12 @@
 echo doc.**.users@($name == "ken").$age.0
 ```
 
+## NodeSelect: @cond
+
+```go
+foo@cond
+```
+
+```go
+[self for self in foo.XGo_Enum() if func(self NodeT) bool { return cond }(self)]
+```
