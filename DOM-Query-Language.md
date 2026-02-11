@@ -26,8 +26,7 @@ It is equivalent to
 
 ```go
 NodeSet_Cast(func(yield func(NodeType) bool) {
-    it := expr.XGo_Enum()
-    it(func(self NodeSet) bool {
+    expr.XGo_Enum()(func(self NodeSet) bool {
         if cond {
             yield(self.XGo_Node())
         }
