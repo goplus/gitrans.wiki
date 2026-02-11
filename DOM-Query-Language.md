@@ -2,7 +2,6 @@
 
 * Node: https://pkg.go.dev/golang.org/x/net/html#Node
 * NodeSet: `type NodeSet iter.Seq[*Node]`
-* ValueSet: `type ValueSet iter.Seq[Value]`
 * ChildNodes: `.name as NodeSet`
   * `.ident`
   * `."element-name"`
